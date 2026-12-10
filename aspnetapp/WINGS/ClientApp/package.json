@@ -18,7 +18,7 @@
     "chart.js": "^4.4.3",
     "file-saver": "^2.0.5",
     "font-awesome": "^4.7.0",
-    "glob": "^10.4.2",
+    "glob": "^14.0.0",
     "history": "^5.3.0",
     "html-react-parser": "^1.2.4",
     "jquery": "^3.5.1",
